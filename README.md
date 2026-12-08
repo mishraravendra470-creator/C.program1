@@ -28,7 +28,7 @@ C Programming
 4. Enter student details and marks.
 
 ## Author
-Khushbu Mishra 
+Khushbu Mishra and Payal Raj harijan 
 
 ## Project Type
 First-Year project 
