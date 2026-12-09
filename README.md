@@ -36,7 +36,7 @@ First-Year project
 ## Sample Output 
 The program displays the student's name,roll number,total marks, percentage and final result(PASS or FAIL)
 ## Example Output 
-Name: Rahul
+Name: Rahul sharma 
 Roll Number: 101
 Total Marks: 400/500
 Percentage: 80.00%
